@@ -33,7 +33,6 @@ I analyze blockchain data, decode smart contracts, and build analytical tools to
 ---
 
 ### 📂 Featured Work & Repositories
-- **[DeFi Liquidity & Lending Risk Monitor](#)** — Python & SQL framework for analyzing pool depth, exit slippage, and lending protocol utilization.
 - **[Scroll Sybil Detector](https://github.com/EbrahimYousefi/sybil-detector)** — Source project that detects sybil addresses on the Scroll blockchain by analyzing on-chain transactions.
 - **[On-Chain SQL Query Library](https://github.com/EbrahimYousefi/onchain-sql-analytics)** — Curated collection of production-grade SQL queries for DEX volume, cohort retention, and cross-chain bridge flows.
 
