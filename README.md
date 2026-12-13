@@ -42,4 +42,4 @@ I analyze blockchain data, decode smart contracts, and build analytical tools to
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/ebrahimyousefi](https://www.linkedin.com/in/ebrahimyousefi)
 - **Email:** ebrahimyousefimsc97@gmail.com
-- **Telegram:** [Yousefi](https://www.linkedin.com/in/ebrahimyousefi)
+- **Telegram:** [Yousefi](https://t.me/ebi_yousefi_94)
